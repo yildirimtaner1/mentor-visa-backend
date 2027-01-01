@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-17",
+    "drawType": "Researchers",
+    "crsScore": 518,
+    "itasIssued": 500,
+    "notes": "First round held under the Researchers with Canadian Work Experience category."
+  },
+  {
+    "date": "2026-12-16",
+    "drawType": "French",
+    "crsScore": 424,
+    "itasIssued": 3000
+  },
+  {
+    "date": "2026-12-14",
+    "drawType": "Military",
+    "crsScore": 367,
+    "itasIssued": 2,
+    "notes": "Smallest Express Entry round of 2026 - only 2 invitations issued."
+  },
+  {
+    "date": "2026-12-09",
+    "drawType": "CEC",
+    "crsScore": 550,
+    "itasIssued": 6000,
+    "notes": "Highest CEC cut-off of 2026 - 31 points above the Oct 15 round, and the first CEC round since the Nov 3 CRS changes."
+  },
+  {
+    "date": "2026-12-07",
+    "drawType": "PNP",
+    "crsScore": 688,
+    "itasIssued": 717
+  },
+  {
+    "date": "2026-11-26",
+    "drawType": "STEM",
+    "crsScore": 547,
+    "itasIssued": 600,
+    "notes": "First STEM round of 2026."
+  },
+  {
+    "date": "2026-11-25",
+    "drawType": "French",
+    "crsScore": 401,
+    "itasIssued": 6000
+  },
+  {
+    "date": "2026-11-23",
+    "drawType": "PNP",
+    "crsScore": 673,
+    "itasIssued": 1999,
+    "notes": "Lowest PNP cut-off and largest PNP round of 2026; first draw after the November pause for CRS changes."
+  },
+  {
     "date": "2026-10-28",
     "drawType": "Transport",
     "crsScore": 477,
@@ -31,7 +84,7 @@
     "drawType": "CEC",
     "crsScore": 519,
     "itasIssued": 2500,
-    "notes": "Largest CEC round since the spring - 500 more ITAs than recent rounds."
+    "notes": "500 more ITAs than each of the three previous CEC rounds."
   },
   {
     "date": "2026-10-13",
@@ -117,7 +170,7 @@
     "drawType": "CEC",
     "crsScore": 523,
     "itasIssued": 1000,
-    "notes": "Highest CEC cut-off of 2026 and its smallest CEC round."
+    "notes": "Smallest CEC round of 2026."
   },
   {
     "date": "2026-08-17",
@@ -156,7 +209,7 @@
     "drawType": "Military",
     "crsScore": 368,
     "itasIssued": 4,
-    "notes": "Smallest Express Entry round on record — only 4 invitations issued."
+    "notes": "Only 4 invitations issued."
   },
   {
     "date": "2026-07-22",
@@ -200,7 +253,7 @@
     "drawType": "PNP",
     "crsScore": 708,
     "itasIssued": 534,
-    "notes": "Lowest PNP cut-off of 2026; first PNP round since June 22."
+    "notes": "First PNP round since June 22."
   },
   {
     "date": "2026-06-25",
@@ -225,7 +278,7 @@
     "drawType": "PNP",
     "crsScore": 730,
     "itasIssued": 955,
-    "notes": "Largest PNP round of 2026 and lowest PNP cut-off of the year; first draw since May 28."
+    "notes": "First draw since May 28."
   },
   {
     "date": "2026-05-28",
